@@ -1,0 +1,29 @@
+
+# Node
+node_modules/
+frontend/dist/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Machine Learning model files
+*.pkl
+
+# Java / Maven
+backend/target/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
